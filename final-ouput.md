@@ -4,7 +4,16 @@
 
 **Lecturer:** Lê Minh Đức  
 **Group:** 6  
-**Student:** Phạm Ngọc Hòa — hoa25ms13299  
+**Group members:**
+
+| Member | Responsibility |
+|---|---|
+| Tô Thanh Hải | Background, related work and Zotero literature review |
+| Phạm Ngọc Hòa — hoa25ms13299 | Project frame, integration and final document coordination |
+| Đỗ Quang Hiệp | Proposed solution, architecture and technology |
+| Trịnh Đức Dương | Research methodology, project plan and risk management |
+| Ngô Anh Đức | Evaluation, results, limitations and presentation review |
+
 **Product:** Ngày Lành  
 **Hanoi, 2026**
 
